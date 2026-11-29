@@ -19,7 +19,7 @@
             "open_issues": 155,
             "owner": "xwmx",
             "repo": "nb",
-            "stars": 8488,
+            "stars": 8489,
             "topics": [
               "archiving",
               "bash",
@@ -61,7 +61,7 @@
             "open_issues": 804,
             "owner": "dendronhq",
             "repo": "dendron",
-            "stars": 7473,
+            "stars": 7472,
             "topics": [
               "dendron",
               "markdown",
@@ -89,7 +89,7 @@
             "open_issues": 318,
             "owner": "athensresearch",
             "repo": "athens",
-            "stars": 6297,
+            "stars": 6296,
             "topics": [
               "hacktoberfest",
               "knowledge-base",
@@ -147,7 +147,7 @@
             "open_issues": 1,
             "owner": "iwe-org",
             "repo": "iwe",
-            "stars": 1848,
+            "stars": 1851,
             "topics": [
               "ai-agents",
               "ai-memory",
@@ -211,8 +211,8 @@
             "id": 1104105962,
             "language": "C#",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T17:18:47Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-28T12:29:20Z",
+            "open_issues": 3,
             "owner": "Christian-Gennari",
             "repo": "Nostos",
             "stars": 32,
@@ -606,7 +606,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:31:04.132Z",
+    "last_updated": "2026-11-29T10:29:59.361Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Zettelkasten resources.",
