@@ -19,7 +19,7 @@
             "open_issues": 155,
             "owner": "xwmx",
             "repo": "nb",
-            "stars": 8489,
+            "stars": 8492,
             "topics": [
               "archiving",
               "bash",
@@ -61,7 +61,7 @@
             "open_issues": 804,
             "owner": "dendronhq",
             "repo": "dendron",
-            "stars": 7472,
+            "stars": 7473,
             "topics": [
               "dendron",
               "markdown",
@@ -89,7 +89,7 @@
             "open_issues": 318,
             "owner": "athensresearch",
             "repo": "athens",
-            "stars": 6296,
+            "stars": 6297,
             "topics": [
               "hacktoberfest",
               "knowledge-base",
@@ -118,7 +118,7 @@
             "open_issues": 34,
             "owner": "zk-org",
             "repo": "zk",
-            "stars": 2885,
+            "stars": 2886,
             "topics": [
               "cli",
               "documentation-tool",
@@ -143,11 +143,11 @@
             "id": 860188605,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T02:59:35Z",
-            "open_issues": 1,
+            "last_commit": "2026-11-29T18:42:10Z",
+            "open_issues": 4,
             "owner": "iwe-org",
             "repo": "iwe",
-            "stars": 1851,
+            "stars": 1856,
             "topics": [
               "ai-agents",
               "ai-memory",
@@ -211,7 +211,7 @@
             "id": 1104105962,
             "language": "C#",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T12:29:20Z",
+            "last_commit": "2026-11-29T23:30:25Z",
             "open_issues": 3,
             "owner": "Christian-Gennari",
             "repo": "Nostos",
@@ -606,7 +606,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T10:29:59.361Z",
+    "last_updated": "2026-11-30T11:42:09.906Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Zettelkasten resources.",
