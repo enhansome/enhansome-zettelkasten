@@ -16,13 +16,13 @@
 
 ### Apps
 
-* [nb](https://github.com/xwmx/nb) ⭐ 8,492 | 🐛 155 | 🌐 Shell | 📅 2026-11-25
-* [Dendron](https://github.com/dendronhq/dendron) ⭐ 7,473 | 🐛 804 | 🌐 TypeScript | 📅 2025-11-13
-* [Athens](https://github.com/athensresearch/athens) ⭐ 6,297 | 🐛 318 | 🌐 Clojure | 📅 2023-02-03
+* [nb](https://github.com/xwmx/nb) ⭐ 8,495 | 🐛 156 | 🌐 Shell | 📅 2026-11-25
+* [Dendron](https://github.com/dendronhq/dendron) ⭐ 7,474 | 🐛 804 | 🌐 TypeScript | 📅 2025-11-13
+* [Athens](https://github.com/athensresearch/athens) ⭐ 6,298 | 🐛 318 | 🌐 Clojure | 📅 2023-02-03
 * [zk](https://github.com/zk-org/zk) ⭐ 2,886 | 🐛 34 | 🌐 Go | 📅 2026-11-27. Plain-text Zettelkasten on the command line, with native LSP support and editor integrations for Neovim, Emacs, and VSCode.
-* [IWE](https://github.com/iwe-org/iwe) ⭐ 1,856 | 🐛 4 | 🌐 Rust | 📅 2026-11-29
+* [IWE](https://github.com/iwe-org/iwe) ⭐ 1,858 | 🐛 1 | 🌐 Rust | 📅 2026-12-01
 * [Sublimeless\_ZK](https://github.com/renerocksai/sublimeless_zk) ⭐ 205 | 🐛 40 | 🌐 Python | 📅 2019-02-03
-* [Nostos](https://github.com/Christian-Gennari/Nostos) ⭐ 32 | 🐛 3 | 🌐 C# | 📅 2026-11-29
+* [Nostos](https://github.com/Christian-Gennari/Nostos) ⭐ 32 | 🐛 3 | 🌐 C# | 📅 2026-11-30
 * [zknotes](https://github.com/bburdette/zknotes) ⭐ 24 | 🐛 1 | 🌐 Elm | 📅 2026-11-21
 * [Amplenote](https://www.amplenote.com)
 * [Bear](https://bear.app)
@@ -104,4 +104,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
