@@ -19,7 +19,7 @@
             "open_issues": 156,
             "owner": "xwmx",
             "repo": "nb",
-            "stars": 8495,
+            "stars": 8497,
             "topics": [
               "archiving",
               "bash",
@@ -118,7 +118,7 @@
             "open_issues": 34,
             "owner": "zk-org",
             "repo": "zk",
-            "stars": 2886,
+            "stars": 2889,
             "topics": [
               "cli",
               "documentation-tool",
@@ -147,7 +147,7 @@
             "open_issues": 1,
             "owner": "iwe-org",
             "repo": "iwe",
-            "stars": 1858,
+            "stars": 1859,
             "topics": [
               "ai-agents",
               "ai-memory",
@@ -211,8 +211,8 @@
             "id": 1104105962,
             "language": "C#",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-30T22:13:57Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-02T20:50:51Z",
+            "open_issues": 14,
             "owner": "Christian-Gennari",
             "repo": "Nostos",
             "stars": 32,
@@ -606,7 +606,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:24:45.977Z",
+    "last_updated": "2026-12-03T00:34:05.971Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of awesome Zettelkasten resources.",
